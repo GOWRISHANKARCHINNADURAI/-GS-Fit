@@ -27,7 +27,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract GS Fit project
-        run: unzip -q 'GSFitAndroid_Project(1).zip' -d extracted
+        run: unzip -q 'GSFitAndroid_Project_v2.zip' -d extracted
 
       - name: Build APK
         run: |
